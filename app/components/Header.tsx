@@ -8,7 +8,7 @@ export default function Header() {
   const [areaOpen, setAreaOpen] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [mobileServicesOpen, setMobileServicesOpen] = useState(false);
-  const [mobileAreaOpen, setMobileAreaOpen] = useState(false);
+ 
 
   const servicesTimeout = useRef<NodeJS.Timeout | null>(null);
   const areaTimeout = useRef<NodeJS.Timeout | null>(null);

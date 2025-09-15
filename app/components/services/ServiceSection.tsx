@@ -45,9 +45,9 @@ export default function ServiceSection() {
               Streamlined lead management system to organize, track, and nurture
               your prospects from initial contact to successful closing.
             </p>
-            <button className="text-primary font-semibold hover:text-blue-700 transition-colors">
+            <Link href= "" className="text-primary font-semibold hover:text-blue-700 transition-colors">
               Learn More →
-            </button>
+            </Link>
           </div>
 
           {/* Lead Generation */}
@@ -62,9 +62,9 @@ export default function ServiceSection() {
               Targeted lead generation strategies using digital marketing, social
               media, and data analytics to attract qualified prospects.
             </p>
-            <button className="text-primary font-semibold hover:text-blue-700 transition-colors">
+            <Link href= "" className="text-primary font-semibold hover:text-blue-700 transition-colors">
               Learn More →
-            </button>
+            </Link>
           </div>
 
           {/* CRM Management */}
@@ -79,9 +79,9 @@ export default function ServiceSection() {
               Comprehensive CRM solutions to manage client relationships,
               automate workflows, and maximize your conversion rates.
             </p>
-            <button className="text-primary font-semibold hover:text-blue-700 transition-colors">
+            <Link href= "" className="text-primary font-semibold hover:text-blue-700 transition-colors">
               Learn More →
-            </button>
+            </Link>
           </div>
 
           {/* Cold Calling */}
@@ -96,9 +96,9 @@ export default function ServiceSection() {
               Professional cold calling services with trained agents who
               understand real estate market dynamics and conversion techniques.
             </p>
-            <button className="text-primary font-semibold hover:text-blue-700 transition-colors">
+            <Link href= "" className="text-primary font-semibold hover:text-blue-700 transition-colors">
               Learn More →
-            </button>
+            </Link>
           </div>
 
           {/* Property Analysis */}
@@ -113,9 +113,9 @@ export default function ServiceSection() {
               In-depth property analysis including market valuation, investment
               potential assessment, and comprehensive market research reports.
             </p>
-            <button className="text-primary font-semibold hover:text-blue-700 transition-colors">
+            <Link href= "" className="text-primary font-semibold hover:text-blue-700 transition-colors">
               Learn More →
-            </button>
+            </Link>
           </div>
         </div>
       </div>

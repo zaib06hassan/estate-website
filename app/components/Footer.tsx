@@ -44,16 +44,16 @@ export default function Footer() {
             <h4 className="text-lg font-semibold mb-4">Quick Links</h4>
             <ul className="space-y-2 text-gray-400">
               <li>
-                <a href="/properties/buy" className="hover:text-white">Buy a Home</a>
+                <Link href="/properties/buy" className="hover:text-white">Buy a Home</Link>
               </li>
               <li>
-                <a href="/properties/rent" className="hover:text-white">Rent a Property</a>
+                <Link href="/properties/rent" className="hover:text-white">Rent a Property</Link>
               </li>
               <li>
-                <a href="/agents" className="hover:text-white">Find an Agent</a>
+                <Link href="/agents" className="hover:text-white">Find an Agent</Link>
               </li>
               <li>
-                <a href="/contact" className="hover:text-white">Contact Us</a>
+                <Link href="/contact" className="hover:text-white">Contact Us</Link>
               </li>
             </ul>
           </div>
