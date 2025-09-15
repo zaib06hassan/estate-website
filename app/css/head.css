@@ -1,0 +1,90 @@
+  :where([class^="ri-"])::before {
+      content: "\f3c2";
+      }
+      .dropdown-menu {
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(-10px);
+      transition: all 0.3s ease;
+      }
+      .dropdown:hover .dropdown-menu {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+      }
+      .services-bg {
+      background-image: url('/asset/services-bg.jpg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      }
+       .heros-bg {
+      background-image: url('/asset/about.jpg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      }
+    .testimonial-slider {
+          overflow: hidden;
+          width: 100%;
+        }
+        .testimonial-track {
+          display: flex;
+          width: max-content;
+          animation: slide 20s linear infinite;
+        }
+        @keyframes slide {
+          0% {
+            transform: translateX(0);
+          }
+          100% {
+            transform: translateX(-50%);
+          }
+        }
+      .service-card {
+      transition: all 0.3s ease;
+      cursor: pointer;
+      }
+      .service-card:hover {
+      transform: translateY(-5px);
+      background-color: rgba(59, 130, 246, 0.1);
+      }
+
+        .text-shadow {
+          text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+      }
+
+      .box-shadow {
+          box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+      }
+
+      .transition-height {
+          transition: height 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+
+      .transition-content {
+          transition: opacity 0.4s ease-in, transform 0.3s ease-out;
+      }
+
+     /* Make expanded content always visible */
+.expanded-content {
+  opacity: 1 !important;
+  max-height: none !important;
+  transform: translateY(0) !important;
+  overflow: visible !important;
+  transition: none !important; /* disables transition effects if any */
+}
+
+      .expanded-content.show {
+          opacity: 1;
+          transform: translateY(0);
+          max-height: 1000px;
+      }
+
+      .content-box {
+          transition: transform 0.2s ease;
+      }
+
+      .content-box:hover {
+          transform: scale(1.02);
+      }
