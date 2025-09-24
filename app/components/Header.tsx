@@ -45,14 +45,14 @@ export default function Header() {
         {/* Logo */}
         <div
           className="flex-shrink-0"
-          style={{ width: '150px', height: '30px', display: 'flex', alignItems: 'center' }}
+          style={{ width: '230px', height: '70px', display: 'flex', alignItems: 'center' }}
         >
           <Link href="/">
             <Image
-              src="/asset/img/logoes.png"
+              src="/asset/img/log.png"
               alt="Esthetics Solutions"
-              width={210}
-              height={50}
+              width={2150}
+              height={70}
               style={{ display: 'block' }}
             />
           </Link>
