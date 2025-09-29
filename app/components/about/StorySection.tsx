@@ -19,39 +19,44 @@ export default function StorySection() {
           </div>
 
           {/* Text Section */}
-          <div className="order-1 lg:order-2 space-y-6">
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-              Our Story
-            </h2>
-            <p className="text-lg text-gray-600 leading-relaxed">
-              Founded with a vision to revolutionize the real estate experience,
-              Hi Real Estate Services has grown from a small team of passionate
-              professionals into a trusted name in the industry. Our journey began
-              with a simple belief: every client deserves exceptional service,
-              transparency, and results that exceed expectations.
-            </p>
-            <p className="text-lg text-gray-600 leading-relaxed">
-              Over the years, we&apos;ve helped thousands of families find their
-              perfect homes, investors secure profitable properties, and sellers
-              achieve top-dollar returns. What sets us apart is our unwavering
-              commitment to building lasting relationships and delivering
-              personalized solutions that align with your unique goals.
-            </p>
-            <div className="flex flex-col sm:flex-row gap-4 mt-8">
-              <Link
-                href="/services"
-                className="bg-orange-600 text-white px-8 py-3 rounded-lg hover:bg-orange-700 transition-colors text-lg font-semibold text-center"
-              >
-                OUR SERVICES
-              </Link>
-              <Link
-                href="/contact"
-                className="border-2 border-orange-600 text-orange-600 px-8 py-3 rounded-lg hover:bg-orange-600 hover:text-white transition-colors text-lg font-semibold text-center"
-              >
-                CONTACT US
-              </Link>
-            </div>
-          </div>
+        <div className="order-1 lg:order-2 space-y-6">
+  <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+    Our Story
+  </h2>
+  <p className="text-lg text-gray-600 leading-relaxed">
+    At <strong>Aurilify</strong>, we believe that real estate success starts with the right strategy, tools, 
+    and connections. Our journey began with a simple mission — to empower real estate professionals, 
+    investors, and agencies with innovative solutions that drive growth and efficiency.
+  </p>
+  <p className="text-lg text-gray-600 leading-relaxed">
+    From <strong>skip tracing</strong> and <strong>circle prospecting</strong> to <strong>lead generation</strong> 
+    and <strong>CRM management</strong>, we provide end-to-end services designed to help you find, connect, 
+    and close with the right prospects. Our team is dedicated to streamlining your process through advanced 
+    <strong> lead management systems</strong> and result-driven <strong>cold calling campaigns</strong> that 
+    turn conversations into opportunities.
+  </p>
+  <p className="text-lg text-gray-600 leading-relaxed">
+    Over the years, we’ve grown into a trusted partner for real estate businesses who want to scale smarter, 
+    not harder. At <strong>Aurilify</strong>, we don’t just provide services—we build long-term relationships 
+    that fuel your success in today’s competitive real estate market.
+  </p>
+<div className="flex flex-col sm:flex-row gap-4 mt-8">
+  <Link
+    href="/services"
+    className="bg-orange-600 text-white px-8 py-3 rounded-lg hover:bg-orange-700 transition-colors text-lg font-semibold text-center"
+  >
+    OUR SERVICES
+  </Link>
+  <a
+    href="mailto:contact@aurilify.com"
+    className="border-2 border-orange-600 text-orange-600 px-8 py-3 rounded-lg hover:bg-orange-600 hover:text-white transition-colors text-lg font-semibold text-center"
+  >
+    CONTACT US
+  </a>
+</div>
+
+</div>
+
         </div>
       </div>
     </section>

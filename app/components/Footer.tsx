@@ -44,13 +44,10 @@ export default function Footer() {
             <h4 className="text-lg font-semibold mb-4">Quick Links</h4>
             <ul className="space-y-2 text-gray-400">
               <li>
-                <Link href="/properties/buy" className="hover:text-white">Buy a Home</Link>
+                <Link href="/services" className="hover:text-white">Services</Link>
               </li>
               <li>
-                <Link href="/properties/rent" className="hover:text-white">Rent a Property</Link>
-              </li>
-              <li>
-                <Link href="/agents" className="hover:text-white">Find an Agent</Link>
+                <Link href="/about" className="hover:text-white">About Us</Link>
               </li>
               <li>
                 <Link href="/contact" className="hover:text-white">Contact Us</Link>
@@ -62,10 +59,11 @@ export default function Footer() {
           <div>
             <h4 className="text-lg font-semibold mb-4">Popular Areas</h4>
             <ul className="space-y-2 text-gray-400">
-              <li>Lahore, Pakistan</li>
-              <li>Karachi, Pakistan</li>
-              <li>Islamabad, Pakistan</li>
-              <li>Multan, Pakistan</li>
+              <li>California</li>
+              <li>Texas</li>
+              <li>Florida</li>
+              <li>New York</li>
+               <li>Georgia</li>
             </ul>
           </div>
 
@@ -75,21 +73,15 @@ export default function Footer() {
             <ul className="space-y-2 text-gray-400">
               <li className="flex items-center">
                 <div className="w-5 h-5 flex items-center justify-center mr-2">
-                  <i className="ri-phone-line"></i>
-                </div>
-                +92 300 1234567
-              </li>
-              <li className="flex items-center">
-                <div className="w-5 h-5 flex items-center justify-center mr-2">
                   <i className="ri-mail-line"></i>
                 </div>
-                info@realestate.com
+                contact@aureliafy.com
               </li>
               <li className="flex items-center">
                 <div className="w-5 h-5 flex items-center justify-center mr-2">
                   <i className="ri-map-pin-line"></i>
                 </div>
-                DHA Phase 6, Lahore, Pakistan
+                5900 Balcones Drive #20378 Austin TX, USA 78731
               </li>
             </ul>
           </div>

@@ -1,5 +1,6 @@
 import HeroSection from "../app/components/about/HeroSection";
 import StorySection from "../app/components/about/StorySection";
+import ChooseSection from "../app/components/about/ChooseSection";
 
 
 
@@ -15,6 +16,7 @@ export default function service() {
     <div>
       <HeroSection />
          <StorySection />
+          <ChooseSection />
     </div>
   );
 }

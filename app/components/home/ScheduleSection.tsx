@@ -17,16 +17,7 @@ export default function ScheduleSection() {
               Have questions or want to schedule a tour?
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-              <a
-                href="tel:+92-300-1234567"
-                className="flex items-center text-primary hover:text-blue-600"
-              >
-                <div className="w-10 h-10 flex items-center justify-center bg-primary/10 rounded-full mr-2">
-                  <i className="ri-phone-line"></i>
-                </div>
-                <span className="font-semibold">+92-300-1234567</span>
-              </a>
-              <span className="hidden sm:inline text-gray-400">or</span>
+             
               <a
                 href="mailto:info@realestate.com"
                 className="flex items-center text-primary hover:text-blue-600"
@@ -34,7 +25,7 @@ export default function ScheduleSection() {
                 <div className="w-10 h-10 flex items-center justify-center bg-primary/10 rounded-full mr-2">
                   <i className="ri-mail-line"></i>
                 </div>
-                <span className="font-semibold">info@realestate.com</span>
+                <span className="font-semibold">contact@aureliafy.com</span>
               </a>
             </div>
           </div>
